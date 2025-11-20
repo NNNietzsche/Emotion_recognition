@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pth
+*.pt
+*.dylib
+*.so
+*.npz
+*.npy
+*.onnx
+.DS_Store
+
